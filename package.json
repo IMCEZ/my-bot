@@ -1,0 +1,19 @@
+{
+  "name": "discord-admin-bot",
+  "version": "1.0.0",
+  "description": "Discord bot for role-based admin commands",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "commands:guild": "node src/deploy-commands.js guild",
+    "commands:global": "node src/deploy-commands.js global",
+    "dev": "node --watch src/index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "discord.js": "^14.14.0",
+    "dotenv": "^16.3.1"
+  }
+}
